@@ -12,7 +12,7 @@ This project provides a set of feature engineering tools to preprocess, transfor
 * Integral Image feature extraction from scratch
 * HAAR-like feature extraction from scratch
 
-## Tested on Machine Learning models
+## Tested on Machine Learning Models
 
 * AdaBoost
 * Decision Tree
